@@ -31,7 +31,7 @@ Through academic projects, I'm developing my skills in programming, statistical 
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Stata](https://img.shields.io/badge/Stata-1A5F91?style=for-the-badge)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 
 ### Data Analysis & Workspace
 
