@@ -22,9 +22,6 @@ Through academic projects, I'm developing my skills in programming, statistical 
 
 ---
 
-
-
-
 ## 💻 My Analytical Toolkit
 
 ### Programming, Statistics & Databases
@@ -38,8 +35,11 @@ Through academic projects, I'm developing my skills in programming, statistical 
 ![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
+---
 
+## 🎓 Certifications
 
+- **SQL for Beginners** — LearnSQL.it (December 2026) · [View Certificate](https://learnsql.it/files/course-certificate/GnRhGdPKplucncjDqNrlHSaXvLIpSXRZDwcLGdxP)
 
 ---
 
