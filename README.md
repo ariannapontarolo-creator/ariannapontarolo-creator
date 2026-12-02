@@ -27,19 +27,16 @@ Through academic projects, I'm developing my skills in programming, statistical 
 
 ## 💻 My Analytical Toolkit
 
-### Programming & Statistics
+### Programming, Statistics & Databases
 
-<p>
-  <img src="assets/python.png" width="48" />
-  <img src="assets/stata.png" width="48" />
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Stata](https://img.shields.io/badge/Stata-1A5F91?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
 
 ### Data Analysis & Workspace
 
-<p>
-  <img src="assets/excel.png" width="48" />
-  <img src="assets/jupyter.png" width="48" />
-</p>
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 
 
